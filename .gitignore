@@ -1,0 +1,14 @@
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.lic
+*.sqlite
+*.db
+*.exe
+*.zip
+source/
+private/
+customer-data/
