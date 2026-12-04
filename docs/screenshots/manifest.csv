@@ -1,0 +1,10 @@
+file,screen,edition,version,artifact_sha256,captured_at,fixture,publication_approved,redaction_review,status
+,Login,General,5.37.10.0,,,,false,,PENDING
+,Home,General,5.37.10.0,,,,false,,PENDING
+,Dashboard,General,5.37.10.0,,,,false,,PENDING
+,Designer,General,5.37.10.0,,,,false,,PENDING
+,Planning,General,5.37.10.0,,,,false,,PENDING
+,Warehouse,General,5.37.10.0,,,,false,,PENDING
+,Workflows,General,5.37.10.0,,,,false,,PENDING
+,Roles,General,5.37.10.0,,,,false,,PENDING
+,License,General,5.37.10.0,,,,false,,PENDING
