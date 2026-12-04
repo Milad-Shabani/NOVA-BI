@@ -8,3 +8,6 @@ file,screen,edition,version,artifact_sha256,captured_at,fixture,publication_appr
 ,Workflows,General,5.37.10.0,,,,false,,PENDING
 ,Roles,General,5.37.10.0,,,,false,,PENDING
 ,License,General,5.37.10.0,,,,false,,PENDING
+
+,AI Assistant,General,5.37.10.0,,,,false,,PENDING
+,AI Dashboard Builder,General,5.37.10.0,,,,false,,PENDING
