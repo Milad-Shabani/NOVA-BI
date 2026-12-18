@@ -1,6 +1,9 @@
-# Release status
+# General 5.37.12.63 • Build 68 • 2026-12-18
 
-General target: 5.37.10.0 (owner reported). Actual binary, source, release manifest and SHA-256 pending. No installer is offered. Product-family features require verification against the actual build. Purchase prices, payment provider, issuer compatibility and terms are pending. Product QA: NOT RUN. No security certification or live purchase service.
+Internal evaluation package built. This public repository contains a static product site and synthetic examples. Binary distribution, payment, issuance and public deployment are separate actions.
 
-## Publishing the site
-Use Settings → Pages → Deploy from a branch → main → /docs. The GitHub Pages configuration is not changed by these source files. Verify deployment before sharing a live site URL. The HTML catalog is self-contained and downloadable; browser print can save it as PDF. The product mockup is not a real screenshot.
+- 138 automated Python tests passed on Linux with Python 3.12.16. One native Windows identity test was skipped.
+- 218,999 dates checked in both directions against the embedded mapping. This does not certify national holidays.
+- The six-row local example returned 840 / 1,000 and 100 / 400. The design was reviewed manually. No external model was queried.
+- Windows installation, production SQL Server, actual browser rendering, enterprise sign-in and third-party model integration await environment-specific acceptance.
+- No governmental endorsement, certification or benchmark superiority is claimed.

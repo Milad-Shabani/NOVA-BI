@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بازسازی شاخص‌ها | NOVA BI General 68</title><link rel="stylesheet" href="style.css">
+<style>
+main{max-width:1020px}h1{font-size:clamp(28px,4vw,47px)}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px;margin:22px 0}
+.kpis div{color:white;background:#122942;border-radius:14px;padding:20px}.kpis strong{display:block;font:700 29px/1.6 system-ui,Tahoma;color:#f9faff}.kpis div:last-child{background:#0b6863}
+.controls{display:flex;flex-wrap:wrap;gap:15px;align-items:end}select{font:inherit;padding:5px 16px;min-width:135px;color:#183852;background:white;border:1px solid #aebed0;border-radius:8px;display:block}
+.controls a{margin-inline-start:auto}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:10px 15px;border-bottom:1px solid #dde7f0}thead,tfoot{background:#e8f1f8}
+.callout{margin:18px 0}article h3{color:#145658}label{font-weight:bold;font-size:15px}.eyebrow{direction:ltr;text-align:right;color:#9e1455}
+@media print{header,.controls a,footer{display:none}section{break-inside:avoid}.kpis div,.kpis strong{color:#10243a!important;background:white!important}}
+</style></head>
+<body><header><a class="logo" href="index.html">NOVA <b>BI</b></a><nav><a href="index.html">خانه</a><a href="product-guide.html">راهنما</a><a href="ai-dashboard.html">داشبوردساز</a><a href="catalog.html">کاتالوگ</a></nav></header>
+<main><section><div class="eyebrow">GENERAL &nbsp; / &nbsp; 5.37.12.63 &nbsp; · &nbsp; BUILD 68</div>
+<h1>چطور به تحقق ۸۴ درصد رسیدیم؟</h1>
+<p>دو تیم در سه ماه ۸۴۰ واحد درآمد ثبت کرده‌اند. ماه یا تیم را تغییر دهید تا ببینید جمع‌ها و نسبت‌ها چطور عوض می‌شوند. هر سطر یک تیم در یک ماه است و همهٔ اعداد ساختگی‌اند.</p></section>
+<section class="card">
+<div class="controls">
+<label>تیم<select id="team"><option value="">هر دو تیم</option><option value="A">الف</option><option value="B">ب</option></select></label>
+<label>دوره<select id="month"><option value="">سه ماه</option><option value="01">ماه اول</option><option value="02">ماه دوم</option><option value="03">ماه سوم</option></select></label>
+<a class="btn" href="team_month.csv" download>دریافت فایل نمونه</a></div>
+<div class="kpis" aria-live="polite"><div>درآمد<strong id="revenue">۸۴۰</strong></div><div>هدف<strong id="target">۱٬۰۰۰</strong></div><div>تحقق هدف<strong id="attain">۸۴٪</strong></div><div>نرخ تبدیل<strong id="convert">۲۵٪</strong></div></div>
+<div class="scroll"><table aria-label="جزئیات محاسبه"><thead><tr><th>ماه</th><th>تیم</th><th>درآمد</th><th>هدف</th><th>موفق</th><th>اقدام</th></tr></thead><tbody id="lines"></tbody><tfoot id="total"></tfoot></table></div>
+<noscript>برای فعال کردن فیلترها جاوااسکریپت مرورگر را فعال کنید.</noscript>
+<div class="callout" id="formula"></div>
+<p>برای هر نسبت، اول مقادیر انتخاب‌شده را جمع می‌کنیم. میانگین سادهٔ درصدهای تیم‌ها به تیم با ۴۰ اقدام همان وزنی را می‌دهد که به تیم با ۹۰ اقدام می‌دهد. از همین رو نرخ تبدیل را از کل موفقیت‌ها تقسیم بر کل اقدام‌ها حساب می‌کنیم.</p>
+</section>
+<section><h2>دامنهٔ آزمون ساخت ۶۸</h2><div class="grid">
+<article class="card"><h3>داشبورد محلی</h3><p>همین فایل در مسیر پیش‌نمایش، ویرایش و ذخیرهٔ بومی آزموده شد. مخرج صفر مقدار تعریف‌نشده برگرداند و ذخیرهٔ فایل تغییرکرده با رسید قبلی متوقف شد. فیلترهای این صفحه برای بازسازی محاسبه در مرورگرند.</p></article>
+<article class="card"><h3>برنامهٔ روزانه</h3><p>۱۲، ۱۸ و ۳۰ ورودی با زمان رسیدگی ۱۰ دقیقه به ۶۰۰ دقیقه کار می‌رسند. با بسته بودن دو روز اول و ۴۵۰ دقیقه ظرفیت، روز سوم دو نفر لازم دارد. باز شدن روز دوم بار را میان دو روز تقسیم می‌کند.</p></article>
+<article class="card"><h3>تقویم</h3><p>کلیدهای ۲۱۸٬۹۹۹ روز در هر دو مسیر شمسی و میلادی با بستهٔ داخلی تطبیق یافتند. روزهای بسته را هر سازمان تعیین می‌کند.</p></article></div></section>
+<section><h2>آنچه در محیط سازمان بررسی می‌شود</h2><p>۱۳۸ آزمون خودکار پایتون روی لینوکس موفق بود. یک آزمون حساب بومی ویندوز اجرا نشد. نصب ویندوز، اتصال زندهٔ انبار، مرورگر واقعی و ارائه‌دهندهٔ مدل بیرونی به آزمون محیط مقصد نیاز دارند.</p><a href="index.html#demo" class="btn">آزمایش سناریوی ظرفیت</a></section></main>
+<footer>NOVA BI General · 2026-12-18</footer>
+<script>
+const input=[["01","A",120,150,12,60],["01","B",90,100,8,40],["02","A",140,170,15,60],["02","B",140,180,20,80],["03","A",200,220,25,90],["03","B",150,180,20,70]];
+const $=id=>document.getElementById(id);
+const fmt=x=>x.toLocaleString("fa-IR",{maximumFractionDigits:2});
+const pct=(x,y)=>y?fmt(100*x/y)+"٪":"تعریف‌نشده";
+function row(dst,values){
+ const tr=document.createElement("tr");for(const v of values){const td=document.createElement("td");td.textContent=v;tr.append(td)}dst.append(tr);
+}
+function refresh(){
+ const data=input.filter(r=>(!$("team").value||r[1]===$("team").value)&&(!$("month").value||r[0]===$("month").value));
+ const sums=[2,3,4,5].map(k=>data.reduce((sum,r)=>sum+r[k],0)),[rev,target,done,attempts]=sums;
+ $("lines").replaceChildren();$("total").replaceChildren();
+ for(const r of data)row($("lines"),[fmt(+r[0]),r[1]==="A"?"الف":"ب",...r.slice(2).map(fmt)]);
+ row($("total"),["جمع","",...sums.map(fmt)]);
+ $("revenue").textContent=fmt(rev);$("target").textContent=fmt(target);
+ $("attain").textContent=pct(rev,target);$("convert").textContent=pct(done,attempts);
+ $("formula").textContent="تحقق از "+fmt(rev)+" واحد درآمد در برابر "+fmt(target)+" واحد هدف به دست می‌آید. نرخ تبدیل حاصل "+fmt(done)+" موفقیت از "+fmt(attempts)+" اقدام است.";
+}
+$("team").onchange=refresh;$("month").onchange=refresh;refresh();
+</script></body></html>
